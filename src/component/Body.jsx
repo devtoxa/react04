@@ -1,10 +1,9 @@
 import { useState } from "react";
 
 const Body = () => {
-    const [data, setData] = useState({ name: '', gender: '', memo: '' });
+    const [data, setData] = useState({ name: '', gender: '', memo: '', birth: '' });
     const handleChange = (e) => {
         setData(prev => ({ ...prev, [e.target.name]: e.target.value }))
-
     }
     return (
         <div>
@@ -19,13 +18,13 @@ const Body = () => {
                 </select>
             </div>
             <div>
-                <input type="data" name="birth" placeholder="birth" onChange={handleChange} value={data.birth} />
+                <input type="date" name="birth" placeholder="birth" onChange={handleChange} value={data.birth} />
             </div>
             <div>
                 <textarea name="memo" placeholder="memo" onChange={handleChange} >{data.memo}</textarea>
             </div>
             <h4>결과:</h4>
-            <div>{data.name} / {data.birth} / {data.memo}</div>
+            <div>{data.name} / {data.gender} / {data.birth} / {data.memo}</div>
         </div>
     )
 }
