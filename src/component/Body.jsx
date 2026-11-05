@@ -12,7 +12,8 @@ const Body = () => {
                 <input name="name" placeholder="이름" onChange={handleChange} value={data.name} />
             </div>
             <div>
-                <select name="gender">
+                <select name="gender" onChange={handleChange} >
+                    <option>성별을 선택</option>
                     <option>남성</option>
                     <option>여성</option>
                 </select>
